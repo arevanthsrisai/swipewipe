@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SwipeWipe mark: stacked gallery cards with a confident left-to-right swipe. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path
+        android:fillColor="#3B4038"
+        android:pathData="M33,31h28a10,10 0 0 1 10,10v26a10,10 0 0 1 -10,10h-28a10,10 0 0 1 -10,-10v-26a10,10 0 0 1 10,-10z" />
+    <path
+        android:fillColor="#F4F1E8"
+        android:pathData="M48,44h29a11,11 0 0 1 11,11v29a11,11 0 0 1 -11,11h-29a11,11 0 0 1 -11,-11v-29a11,11 0 0 1 11,-11z" />
+    <path
+        android:strokeColor="#171915"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,63h17" />
+    <path
+        android:fillColor="#171915"
+        android:pathData="M61,51l14,12 -14,12z" />
+</vector>

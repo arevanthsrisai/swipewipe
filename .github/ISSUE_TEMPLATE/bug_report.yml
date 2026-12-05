@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a problem with SwipeWipe
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to file a bug. If media was lost or is
+        behaving unexpectedly, please say so explicitly in "Impact" — those
+        reports are triaged first.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the problem, including exact steps to reproduce.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Media loss or unexpected media behavior (highest priority)
+        - Crash
+        - Feature works incorrectly
+        - UI / visual issue
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SwipeWipe version
+      placeholder: 1.0.0 (or commit SHA if built from source)
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: e.g. Pixel 8, Android 15; or emulator API 34
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Screenshots, logcat output, or anything else that helps. Remove anything you do not want to share.

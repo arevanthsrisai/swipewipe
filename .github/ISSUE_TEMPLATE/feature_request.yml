@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an idea for SwipeWipe
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Local-first constraints
+      description: SwipeWipe is local-only by design (no Internet permission, no accounts, no automatic deletion of media you did not decide on). Ideas are evaluated within these constraints.
+      options:
+        - label: This idea works without any network access or account system
+          required: true
+        - label: This idea does not delete media automatically without a user decision
+          required: true
